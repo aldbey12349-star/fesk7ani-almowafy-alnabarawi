@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- تحسين محركات البحث SEO لصفحة الكافيه والمطعم -->
+    <title>كافيه ومطعم الموافي النبراوي | أفضل مطعم في المنصورة وطلخا</title>
+    <meta name="description" content="استمتع بأشهى الوجبات والمشروبات في كافيه ومطعم الموافي النبراوي بالمنصورة وطلخا. أجواء راقية، خدمة ممتازة، ومنيو متنوع يناسب جميع الأذواق.">
+    <meta name="keywords" content="مطاعم المنصورة, كافيهات طلخا, مطعم الموافي النبراوي, أكل شرقي المنصورة, كافيهات المنصورة المشهورة">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Maintenance Styles --- */
+        #maintenance {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(15px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            text-align: center;
+        }
+        .maintenance-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 30px;
+            border: 2px solid var(--gold);
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.3);
+            max-width: 90%;
+        }
+        .maintenance-box h1 {
+            color: var(--gold);
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        .maintenance-box p {
+            color: #fff;
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        /* --- Large Images for Cafe --- */
+        .cafe-grid .royal-card {
+            border-radius: 25px;
+        }
+        .cafe-grid .card-img-wrap {
+            height: 250px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo"><i class="fas fa-crown"></i></div>
+            <h2 class="preloader-text">كافيه ومطعم الموافي النبراوي</h2>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Global Header -->
+    <header class="global-header">
+        <div class="container header-flex">
+            <div class="menu-trigger" id="sidebar-open"><i class="fas fa-bars"></i></div>
+            <div class="logo-area">
+                <h1 class="royal-logo" onclick="location.href='index.html'">كافيه و مطعم الموافي <span>النبراوي</span></h1>
+            </div>
+            <div class="header-actions">
+                <div class="cart-trigger" id="cart-open">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="royal-logo">الموافي <span>النبراوي</span></h2>
+            <button class="close-btn" id="sidebar-close"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+            <a href="index.html#menu"><i class="fas fa-fish"></i> منيو الفسيخ والأسماك</a>
+            <a href="cafe.html"><i class="fas fa-coffee"></i> كافيه ومطعم النبراوي</a>
+            <a href="index.html#offers"><i class="fas fa-percentage"></i> العروض الحصرية</a>
+            <a href="#contact" onclick="closeSidebar()"><i class="fas fa-phone-alt"></i> تواصل معنا</a>
+        </nav>
+    </aside>
+
+    <!-- Maintenance Overlay -->
+    <div id="maintenance" style="display: none;">
+        <div class="maintenance-box">
+            <h1>🚧 الكافيه تحت الصيانة</h1>
+            <p>باقي صفحات الموقع تعمل بشكل سليم</p>
+            <a href="index.html" class="btn-royal" style="margin-top: 20px;">العودة للرئيسية</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Cafe Hero -->
+        <section class="hero-section" id="cafe-bg">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h2 class="animate__animated animate__fadeInDown">أفضل كافيه ومطعم في <span>المنصورة</span></h2>
+                <p class="hero-subtext">استمتع بأرقى الوجبات والمشروبات في قلب طلخا والمنصورة</p>
+            </div>
+        </section>
+
+        <!-- Cafe Menu -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-title">
+                <h3>منيو مطعم وجبات الموافي النبراوي</h3>
+                    <div class="gold-line"></div>
+                </div>
+                <div class="category-tabs" id="cafe-tabs"></div>
+                <div class="royal-grid cafe-grid" id="cafe-grid"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <h3>تواصل مع مطعم وكافيه النبراوي</h3>
+                    <div class="gold-line"></div>
+                </div>
+                <div class="contact-card-container">
+                    <a id="contact-wa-btn" class="contact-item" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>واتساب</span>
+                    </a>
+                    <a id="contact-call-btn" class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>اتصال</span>
+                    </a>
+                    <a id="social-facebook" class="contact-item" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>فيسبوك</span>
+                    </a>
+                    <a id="social-instagram" class="contact-item" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                        <span>إنستجرام</span>
+                    </a>
+                    <a id="social-tiktok" class="contact-item" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                        <span>تيك توك</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="royal-footer">
+        <div class="container">
+            <div class="footer-content">
+                <h2 class="royal-logo">الموافي <span>النبراوي</span></h2>
+                <p>عنوان التميز في المطاعم والكافيهات بالمنصورة وطلخا</p>
+                <p class="copyright">جميع الحقوق محفوظة © مطعم الموافي النبراوي 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contacts -->
+    <div class="floating-contacts">
+        <a href="#" id="wa-float" class="contact-btn wa-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" id="call-float" class="contact-btn call-btn"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="royal-toast">تمت الإضافة للسلة</div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>طلباتك من كافيه النبراوي</h3>
+            <button class="close-btn" id="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-body" id="cart-items-list"></div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>الإجمالي:</span>
+                <span id="total-price">0 جنيه</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn">تأكيد الطلب</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>تأكيد بيانات التوصيل</h3>
+                <button class="close-btn" id="modal-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>الاسم بالكامل</label>
+                    <input type="text" id="user-name" placeholder="اكتب اسمك هنا...">
+                </div>
+                <div class="form-group">
+                    <label>رقم الموبايل</label>
+                    <input type="tel" id="user-phone" placeholder="01xxxxxxxxx">
+                </div>
+                <div class="form-group">
+                    <label>العنوان (المنصورة / طلخا)</label>
+                    <textarea id="user-address" placeholder="اكتب عنوانك بالتفصيل..."></textarea>
+                </div>
+                <button class="btn-confirm" id="confirm-order">إرسال الطلب للمطعم <i class="fab fa-whatsapp"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="cafe-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- تحسين محركات البحث SEO - عشان تظهر في المنصورة وطلخا -->
+    <title>  طلبات فسخاني الموافي النبراوي  </title>
+    <meta name="description" content="اطلب الآن من فسخاني الموافي النبراوي، أصل الفسخاني في نبروه والمنصورة وطلخا. نقدم أجود أنواع الفسيخ والرنجة والأسماك المملحة بأعلى جودة ملكية وتوصيل سريع.">
+    <meta name="keywords" content="فسيخ المنصورة, فسيخ طلخا, طلبات الموافي النبراوي, فسيخ نبروه, فسخاني المنصورة, توصيل فسيخ">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader (صفحة التحميل الملكية) -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <i class="fas fa-crown"></i>
+            </div>
+            <h2 class="preloader-text">فسخاني الموافي النبراوي</h2>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Global Header -->
+    <header class="global-header">
+        <div class="container header-flex">
+            <div class="menu-trigger" id="sidebar-open">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="logo-area">
+                <!-- تم دمج الكلمة البحثية في اللوجو لتحسين الأرشفة -->
+                <h1 class="royal-logo" onclick="location.href='index.html'">فسخاني الموافي <span>النبراوي</span></h1>
+            </div>
+            <div class="header-actions">
+                <div class="cart-trigger" id="cart-open">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="royal-logo">الموافي <span>النبراوي</span></h2>
+            <button class="close-btn" id="sidebar-close"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+            <a href="#menu" onclick="closeSidebar()"><i class="fas fa-fish"></i> المنيو الملكي</a>
+            <a href="#offers" onclick="closeSidebar()"><i class="fas fa-percentage"></i> العروض الحصرية</a>
+             <a href="cafe.html"><i class="fas fa-coffee"></i> كافيه ومطعم النبراوي</a>
+            <a href="#contact" onclick="closeSidebar()"><i class="fas fa-phone-alt"></i> تواصل معنا</a>
+        </nav>
+    </aside>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h2 class="animate__animated animate__fadeInDown">
+                    أصل الفخامة في المنصورة <br>
+                    <span class="hero-subtext">
+                        نقدم لك أجود أنواع الفسيخ النبراوي والأسماك المملحة في قلب طلخا والمنصورة
+                    </span>
+                </h2>
+                <a href="#menu" class="btn-royal">اكتشف المنيو الملكي</a>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <h3>منيو أصناف الموافي النبراوي</h3>
+                    <div class="gold-line"></div>
+                </div>
+                <div class="category-tabs" id="cat-tabs"></div>
+                <div class="royal-grid" id="products-grid"></div>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section id="offers" class="section-padding bg-darker">
+            <div class="container">
+                <div class="section-title">
+                    <h3>عروض فسيخ المنصورة الحصرية</h3>
+                    <div class="gold-line"></div>
+                </div>
+                <div class="limited-offer-banner" id="limited-offer-banner">
+                    <div class="limited-offer-text">🎉 عرض محدود لأهل المنصورة وطلخا 🎉</div>
+                </div>
+                <div class="royal-grid" id="offers-grid"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="section-title">
+                    <h3>تواصل مع فسخاني الموافي</h3>
+                    <div class="gold-line"></div>
+                </div>
+                <div class="contact-card-container">
+                    <a id="contact-wa-btn" class="contact-item" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>واتساب</span>
+                    </a>
+                    <a id="contact-call-btn" class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>اتصال هاتفى</span>
+                    </a>
+                    <a id="social-facebook" class="contact-item" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>فيسبوك</span>
+                    </a>
+                    <a id="social-instagram" class="contact-item" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                        <span>إنستجرام</span>
+                    </a>
+                    <a id="social-tiktok" class="contact-item" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                        <span>تيك توك</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="royal-footer">
+        <div class="container">
+            <div class="footer-content">
+                <h2 class="royal-logo">الموافي <span>النبراوي</span></h2>
+                <p>أفضل فسخاني في المنصورة وطلخا ونبروه - خبرة سنين في خدمتكم</p>
+                <p class="copyright">جميع الحقوق محفوظة © فسخاني الموافي النبراوي 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contacts -->
+    <div class="floating-contacts">
+        <a href="#" id="wa-float" class="contact-btn wa-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" id="call-float" class="contact-btn call-btn"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="royal-toast">تمت الإضافة لسلة المشتريات</div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>سلة المشتريات الملكية</h3>
+            <button class="close-btn" id="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-body" id="cart-items-list"></div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>الإجمالي الملكي:</span>
+                <span id="total-price">0 جنيه</span>
+            </div>
+            <button class="btn-checkout" id="checkout-btn">تأكيد الطلب الآن</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>بيانات توصيل الطلب</h3>
+                <button class="close-btn" id="modal-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>الاسم بالكامل</label>
+                    <input type="text" id="user-name" placeholder="اكتب اسمك هنا...">
+                </div>
+                <div class="form-group">
+                    <label>رقم الموبايل</label>
+                    <input type="tel" id="user-phone" placeholder="01xxxxxxxxx">
+                </div>
+                <div class="form-group">
+                    <label>العنوان بالتفصيل (المنصورة / طلخا)</label>
+                    <textarea id="user-address" placeholder="اكتب عنوانك بالتفصيل..."></textarea>
+                </div>
+                <button class="btn-confirm" id="confirm-order">إرسال الطلب للموافي النبراوي <i class="fab fa-whatsapp"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
